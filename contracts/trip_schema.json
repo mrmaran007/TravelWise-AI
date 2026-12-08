@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TravelWise Trip",
+  "type": "object",
+  "required": [
+    "trip_id",
+    "origin",
+    "destinations",
+    "start_date",
+    "end_date"
+  ],
+  "properties": {
+    "trip_id": {
+      "type": "string"
+    },
+    "origin": {
+      "type": "string"
+    },
+    "destinations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "end_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "traveller_count": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1
+    },
+    "currency": {
+      "type": "string",
+      "default": "INR"
+    },
+    "preferences": {
+      "type": "object"
+    },
+    "budget": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "additionalProperties": true
+}

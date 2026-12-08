@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TravelWise Itinerary",
+  "type": "object",
+  "required": [
+    "trip_id",
+    "days"
+  ],
+  "properties": {
+    "trip_id": {
+      "type": "string"
+    },
+    "days": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "day_number",
+          "activities"
+        ],
+        "properties": {
+          "day_number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "activities": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "transport_options": {
+      "type": "array",
+      "items": {
+        "$ref": "transport_schema.json"
+      }
+    },
+    "estimated_total": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "currency": {
+      "type": "string",
+      "default": "INR"
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

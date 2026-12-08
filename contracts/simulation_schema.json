@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TravelWise Simulation Result",
+  "type": "object",
+  "required": [
+    "trip_id",
+    "scenario_id",
+    "status"
+  ],
+  "properties": {
+    "trip_id": {
+      "type": "string"
+    },
+    "scenario_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "completed",
+        "failed",
+        "needs_review"
+      ]
+    },
+    "scenario_description": {
+      "type": "string"
+    },
+    "affected_segments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "estimated_cost_change": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "estimated_duration_change_minutes": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "recommended_actions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "requires_human_approval": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TravelWise Transport Option",
+  "type": "object",
+  "required": [
+    "mode",
+    "origin",
+    "destination"
+  ],
+  "properties": {
+    "mode": {
+      "type": "string",
+      "enum": [
+        "bus",
+        "train",
+        "flight",
+        "taxi",
+        "metro",
+        "ferry",
+        "walk",
+        "other"
+      ]
+    },
+    "origin": {
+      "type": "string"
+    },
+    "destination": {
+      "type": "string"
+    },
+    "provider": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "service_number": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "departure_time": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "arrival_time": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "duration_minutes": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "fare": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "currency": {
+      "type": "string",
+      "default": "INR"
+    },
+    "availability_status": {
+      "type": "string",
+      "enum": [
+        "available",
+        "unavailable",
+        "unknown",
+        "estimated"
+      ]
+    },
+    "source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrieved_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": true
+}

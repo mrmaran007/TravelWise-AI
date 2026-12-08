@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TravelWise Budget",
+  "type": "object",
+  "required": [
+    "currency",
+    "total_estimated"
+  ],
+  "properties": {
+    "currency": {
+      "type": "string",
+      "default": "INR"
+    },
+    "total_estimated": {
+      "type": "number",
+      "minimum": 0
+    },
+    "transport": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0
+    },
+    "accommodation": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0
+    },
+    "food": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0
+    },
+    "activities": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0
+    },
+    "local_transport": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0
+    },
+    "contingency": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0
+    },
+    "per_person": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
