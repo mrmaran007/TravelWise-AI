@@ -1,0 +1,741 @@
+{
+  "metadata": {
+    "dataset": "TravelWise AI Curated Destination Intelligence Catalog",
+    "version": "1.0.0",
+    "currency": "INR",
+    "information_type": "cached",
+    "note": "Monthly weather and crowd baselines are historical estimates for offline independent development."
+  },
+  "destinations": [
+    {
+      "name": "Jaipur",
+      "aliases": ["Pink City"],
+      "country": "India",
+      "description": "Historic capital of Rajasthan known for hilltop forts, royal palaces, vibrant bazaars, and Rajasthani cuisine.",
+      "best_seasons": ["October", "November", "December", "January", "February", "March"],
+      "tags": ["heritage", "culture", "architecture", "food", "shopping", "photography"],
+      "coordinates": {"lat": 26.9124, "lon": 75.7873},
+      "estimated_daily_budget_inr": {"budget": 2200, "midrange": 5500, "luxury": 14000},
+      "source": "travelwise_curated_local_catalog",
+      "retrieved_at": "2026-12-01T00:00:00Z",
+      "information_type": "cached",
+      "confidence": "high",
+      "monthly_profiles": {
+        "1": {"avg_high_c": 22.5, "avg_low_c": 8.5, "rainfall_mm": 7, "humidity_pct": 52, "condition": "Cool and sunny", "crowd_index": 80, "season": "peak"},
+        "2": {"avg_high_c": 25.5, "avg_low_c": 11.2, "rainfall_mm": 10, "humidity_pct": 46, "condition": "Pleasant and sunny", "crowd_index": 76, "season": "peak"},
+        "3": {"avg_high_c": 31.8, "avg_low_c": 16.5, "rainfall_mm": 6, "humidity_pct": 35, "condition": "Warm and dry", "crowd_index": 60, "season": "shoulder"},
+        "4": {"avg_high_c": 37.2, "avg_low_c": 22.0, "rainfall_mm": 8, "humidity_pct": 28, "condition": "Hot and dry", "crowd_index": 35, "season": "off-peak"},
+        "5": {"avg_high_c": 40.6, "avg_low_c": 26.0, "rainfall_mm": 16, "humidity_pct": 30, "condition": "Very hot", "crowd_index": 24, "season": "off-peak"},
+        "6": {"avg_high_c": 39.2, "avg_low_c": 27.3, "rainfall_mm": 55, "humidity_pct": 45, "condition": "Hot with pre-monsoon showers", "crowd_index": 28, "season": "off-peak"},
+        "7": {"avg_high_c": 34.0, "avg_low_c": 25.5, "rainfall_mm": 210, "humidity_pct": 72, "condition": "Monsoon showers", "crowd_index": 38, "season": "off-peak"},
+        "8": {"avg_high_c": 32.5, "avg_low_c": 24.5, "rainfall_mm": 195, "humidity_pct": 75, "condition": "Monsoon showers", "crowd_index": 42, "season": "off-peak"},
+        "9": {"avg_high_c": 33.8, "avg_low_c": 23.2, "rainfall_mm": 78, "humidity_pct": 62, "condition": "Warm and clearing", "crowd_index": 50, "season": "shoulder"},
+        "10": {"avg_high_c": 33.0, "avg_low_c": 19.0, "rainfall_mm": 18, "humidity_pct": 45, "condition": "Warm days, pleasant evenings", "crowd_index": 72, "season": "peak"},
+        "11": {"avg_high_c": 28.5, "avg_low_c": 13.5, "rainfall_mm": 4, "humidity_pct": 44, "condition": "Mild and clear", "crowd_index": 82, "season": "peak"},
+        "12": {"avg_high_c": 24.0, "avg_low_c": 9.5, "rainfall_mm": 5, "humidity_pct": 50, "condition": "Cool and crisp", "crowd_index": 88, "season": "peak"}
+      },
+      "attractions": [
+        {
+          "name": "Amber Fort",
+          "category": "heritage",
+          "description": "16th-century hilltop Rajput fort overlooking Maota Lake.",
+          "rating": 4.8,
+          "estimated_duration_hours": 3.0,
+          "entry_fee_inr": 100,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "morning",
+          "tags": ["architecture", "photography", "history"]
+        },
+        {
+          "name": "City Palace",
+          "category": "heritage",
+          "description": "Royal palace complex housing museums, courtyards, and textiles.",
+          "rating": 4.6,
+          "estimated_duration_hours": 2.5,
+          "entry_fee_inr": 300,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "morning",
+          "tags": ["culture", "museum", "architecture"]
+        },
+        {
+          "name": "Hawa Mahal",
+          "category": "architecture",
+          "description": "Iconic five-story sandstone facade with 953 jharokha windows.",
+          "rating": 4.5,
+          "estimated_duration_hours": 1.5,
+          "entry_fee_inr": 50,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "early morning",
+          "tags": ["heritage", "photography"]
+        },
+        {
+          "name": "Jantar Mantar",
+          "category": "heritage",
+          "description": "UNESCO World Heritage astronomical observatory from 1734.",
+          "rating": 4.6,
+          "estimated_duration_hours": 1.5,
+          "entry_fee_inr": 50,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "afternoon",
+          "tags": ["science", "history"]
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Laxmi Misthan Bhandar (LMB)",
+          "cuisine": ["Rajasthani", "North Indian", "Sweets"],
+          "neighborhood": "Johari Bazaar",
+          "price_tier": "moderate",
+          "avg_cost_for_two_inr": 900,
+          "currency": "INR",
+          "rating": 4.4,
+          "dietary_options": ["vegetarian"],
+          "signature_dishes": ["Dal Baati Churma", "Paneer Ghewar"]
+        },
+        {
+          "name": "Suvarna Mahal",
+          "cuisine": ["Rajasthani", "Mughlai"],
+          "neighborhood": "Rambagh",
+          "price_tier": "luxury",
+          "avg_cost_for_two_inr": 6500,
+          "currency": "INR",
+          "rating": 4.8,
+          "dietary_options": ["vegetarian", "non-vegetarian", "gluten-free"],
+          "signature_dishes": ["Laal Maas", "Ker Sangri"]
+        },
+        {
+          "name": "Tapri Central",
+          "cuisine": ["Cafe", "Indian Fusion"],
+          "neighborhood": "C-Scheme",
+          "price_tier": "budget",
+          "avg_cost_for_two_inr": 850,
+          "currency": "INR",
+          "rating": 4.6,
+          "dietary_options": ["vegetarian", "vegan"],
+          "signature_dishes": ["Masala Chai", "Vada Pav", "Dal Pakwan"]
+        }
+      ]
+    },
+    {
+      "name": "Goa",
+      "aliases": ["Panaji", "North Goa", "South Goa"],
+      "country": "India",
+      "description": "Coastal state celebrated for sandy beaches, Portuguese-era churches, seafood, and relaxed tropical atmosphere.",
+      "best_seasons": ["November", "December", "January", "February"],
+      "tags": ["beaches", "nightlife", "food", "relaxation", "water_sports", "heritage"],
+      "coordinates": {"lat": 15.2993, "lon": 74.1240},
+      "estimated_daily_budget_inr": {"budget": 2800, "midrange": 6800, "luxury": 18000},
+      "source": "travelwise_curated_local_catalog",
+      "retrieved_at": "2026-12-01T00:00:00Z",
+      "information_type": "cached",
+      "confidence": "high",
+      "monthly_profiles": {
+        "1": {"avg_high_c": 31.5, "avg_low_c": 20.0, "rainfall_mm": 2, "humidity_pct": 64, "condition": "Sunny and breezy", "crowd_index": 86, "season": "peak"},
+        "2": {"avg_high_c": 31.8, "avg_low_c": 20.5, "rainfall_mm": 1, "humidity_pct": 65, "condition": "Sunny and warm", "crowd_index": 76, "season": "peak"},
+        "3": {"avg_high_c": 32.5, "avg_low_c": 22.8, "rainfall_mm": 2, "humidity_pct": 69, "condition": "Warm and humid", "crowd_index": 58, "season": "shoulder"},
+        "4": {"avg_high_c": 33.4, "avg_low_c": 25.0, "rainfall_mm": 15, "humidity_pct": 72, "condition": "Hot and humid", "crowd_index": 45, "season": "shoulder"},
+        "5": {"avg_high_c": 33.2, "avg_low_c": 26.2, "rainfall_mm": 90, "humidity_pct": 76, "condition": "Humid with pre-monsoon showers", "crowd_index": 38, "season": "off-peak"},
+        "6": {"avg_high_c": 29.8, "avg_low_c": 24.6, "rainfall_mm": 820, "humidity_pct": 87, "condition": "Heavy monsoon rain", "crowd_index": 26, "season": "off-peak"},
+        "7": {"avg_high_c": 28.8, "avg_low_c": 24.0, "rainfall_mm": 910, "humidity_pct": 89, "condition": "Very heavy monsoon rain", "crowd_index": 25, "season": "off-peak"},
+        "8": {"avg_high_c": 28.9, "avg_low_c": 24.0, "rainfall_mm": 540, "humidity_pct": 88, "condition": "Monsoon showers", "crowd_index": 30, "season": "off-peak"},
+        "9": {"avg_high_c": 29.8, "avg_low_c": 23.8, "rainfall_mm": 260, "humidity_pct": 84, "condition": "Moderate rain and lush greenery", "crowd_index": 40, "season": "off-peak"},
+        "10": {"avg_high_c": 31.6, "avg_low_c": 23.4, "rainfall_mm": 115, "humidity_pct": 78, "condition": "Warm with occasional showers", "crowd_index": 56, "season": "shoulder"},
+        "11": {"avg_high_c": 32.8, "avg_low_c": 21.8, "rainfall_mm": 28, "humidity_pct": 68, "condition": "Sunny and pleasant", "crowd_index": 78, "season": "peak"},
+        "12": {"avg_high_c": 32.0, "avg_low_c": 20.5, "rainfall_mm": 6, "humidity_pct": 64, "condition": "Clear skies and festive", "crowd_index": 95, "season": "peak"}
+      },
+      "attractions": [
+        {
+          "name": "Basilica of Bom Jesus",
+          "category": "heritage",
+          "description": "16th-century UNESCO church in Old Goa featuring baroque architecture.",
+          "rating": 4.7,
+          "estimated_duration_hours": 1.5,
+          "entry_fee_inr": 0,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "morning",
+          "tags": ["history", "culture", "architecture"]
+        },
+        {
+          "name": "Palolem Beach",
+          "category": "beaches",
+          "description": "Crescent-shaped South Goa bay known for calm water and kayaking.",
+          "rating": 4.7,
+          "estimated_duration_hours": 4.0,
+          "entry_fee_inr": 0,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "sunset",
+          "tags": ["beaches", "relaxation", "water_sports"]
+        },
+        {
+          "name": "Fort Aguada",
+          "category": "heritage",
+          "description": "17th-century Portuguese sea fort overlooking the Arabian Sea.",
+          "rating": 4.4,
+          "estimated_duration_hours": 1.5,
+          "entry_fee_inr": 25,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "late afternoon",
+          "tags": ["heritage", "photography"]
+        },
+        {
+          "name": "Goa State Museum",
+          "category": "museum",
+          "description": "Indoor museum displaying Goan sculptures, manuscripts, and cultural artifacts.",
+          "rating": 4.2,
+          "estimated_duration_hours": 1.5,
+          "entry_fee_inr": 20,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "afternoon",
+          "tags": ["culture", "heritage"]
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Vinayak Family Restaurant",
+          "cuisine": ["Goan", "Seafood"],
+          "neighborhood": "Assagao",
+          "price_tier": "budget",
+          "avg_cost_for_two_inr": 900,
+          "currency": "INR",
+          "rating": 4.6,
+          "dietary_options": ["non-vegetarian", "vegetarian"],
+          "signature_dishes": ["Goan Fish Thali", "Rava Fried Prawns"]
+        },
+        {
+          "name": "Gunpowder",
+          "cuisine": ["South Indian", "Goan", "Coastal"],
+          "neighborhood": "Assagao",
+          "price_tier": "moderate",
+          "avg_cost_for_two_inr": 1800,
+          "currency": "INR",
+          "rating": 4.5,
+          "dietary_options": ["vegetarian", "non-vegetarian", "vegan", "gluten-free"],
+          "signature_dishes": ["Appam with Stew", "Kerala Beef Fry"]
+        },
+        {
+          "name": "Thalassa",
+          "cuisine": ["Greek", "Mediterranean"],
+          "neighborhood": "Siolim",
+          "price_tier": "luxury",
+          "avg_cost_for_two_inr": 3500,
+          "currency": "INR",
+          "rating": 4.4,
+          "dietary_options": ["vegetarian", "non-vegetarian", "gluten-free"],
+          "signature_dishes": ["Grilled Halloumi", "Seafood Platter"]
+        }
+      ]
+    },
+    {
+      "name": "Munnar",
+      "aliases": ["Idukki Hills"],
+      "country": "India",
+      "description": "Misty Western Ghats hill station in Kerala covered with emerald tea plantations and shola forests.",
+      "best_seasons": ["September", "October", "November", "December", "January", "February", "March"],
+      "tags": ["mountains", "nature", "tea", "relaxation", "trekking", "photography"],
+      "coordinates": {"lat": 10.0889, "lon": 77.0595},
+      "estimated_daily_budget_inr": {"budget": 2000, "midrange": 4800, "luxury": 12000},
+      "source": "travelwise_curated_local_catalog",
+      "retrieved_at": "2026-12-01T00:00:00Z",
+      "information_type": "cached",
+      "confidence": "high",
+      "monthly_profiles": {
+        "1": {"avg_high_c": 22.0, "avg_low_c": 10.5, "rainfall_mm": 15, "humidity_pct": 68, "condition": "Cool and misty", "crowd_index": 72, "season": "peak"},
+        "2": {"avg_high_c": 23.5, "avg_low_c": 11.5, "rainfall_mm": 20, "humidity_pct": 66, "condition": "Pleasant and clear", "crowd_index": 64, "season": "peak"},
+        "3": {"avg_high_c": 25.0, "avg_low_c": 13.5, "rainfall_mm": 35, "humidity_pct": 65, "condition": "Mild and bright", "crowd_index": 58, "season": "shoulder"},
+        "4": {"avg_high_c": 25.2, "avg_low_c": 15.0, "rainfall_mm": 105, "humidity_pct": 74, "condition": "Warm with afternoon showers", "crowd_index": 62, "season": "shoulder"},
+        "5": {"avg_high_c": 24.5, "avg_low_c": 15.8, "rainfall_mm": 175, "humidity_pct": 80, "condition": "Pre-monsoon mist", "crowd_index": 55, "season": "shoulder"},
+        "6": {"avg_high_c": 20.5, "avg_low_c": 15.0, "rainfall_mm": 560, "humidity_pct": 92, "condition": "Heavy monsoon rain", "crowd_index": 28, "season": "off-peak"},
+        "7": {"avg_high_c": 19.5, "avg_low_c": 14.5, "rainfall_mm": 720, "humidity_pct": 94, "condition": "Very heavy monsoon rain", "crowd_index": 24, "season": "off-peak"},
+        "8": {"avg_high_c": 20.0, "avg_low_c": 14.5, "rainfall_mm": 480, "humidity_pct": 92, "condition": "Monsoon showers and fog", "crowd_index": 32, "season": "off-peak"},
+        "9": {"avg_high_c": 21.5, "avg_low_c": 14.0, "rainfall_mm": 210, "humidity_pct": 85, "condition": "Lush green, light showers", "crowd_index": 52, "season": "shoulder"},
+        "10": {"avg_high_c": 22.0, "avg_low_c": 13.5, "rainfall_mm": 180, "humidity_pct": 82, "condition": "Cool with passing showers", "crowd_index": 65, "season": "peak"},
+        "11": {"avg_high_c": 21.8, "avg_low_c": 12.0, "rainfall_mm": 85, "humidity_pct": 76, "condition": "Crisp and scenic", "crowd_index": 74, "season": "peak"},
+        "12": {"avg_high_c": 21.5, "avg_low_c": 10.5, "rainfall_mm": 30, "humidity_pct": 70, "condition": "Cool winter mist", "crowd_index": 82, "season": "peak"}
+      },
+      "attractions": [
+        {
+          "name": "Eravikulam National Park",
+          "category": "nature",
+          "description": "High-altitude rolling grasslands home to the endangered Nilgiri Tahr.",
+          "rating": 4.7,
+          "estimated_duration_hours": 3.0,
+          "entry_fee_inr": 200,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "early morning",
+          "tags": ["wildlife", "mountains", "trekking"]
+        },
+        {
+          "name": "Tata Tea Museum (Nallathanni)",
+          "category": "museum",
+          "description": "Historic tea processing factory showcasing century-old machinery and tastings.",
+          "rating": 4.4,
+          "estimated_duration_hours": 1.5,
+          "entry_fee_inr": 150,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "morning",
+          "tags": ["tea", "culture"]
+        },
+        {
+          "name": "Top Station Viewpoint",
+          "category": "nature",
+          "description": "Panoramic ridge on the Kerala-Tamil Nadu border above cloud valleys.",
+          "rating": 4.6,
+          "estimated_duration_hours": 2.0,
+          "entry_fee_inr": 0,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "early morning",
+          "tags": ["mountains", "photography"]
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Saravana Bhavan Munnar",
+          "cuisine": ["South Indian"],
+          "neighborhood": "Munnar Town",
+          "price_tier": "budget",
+          "avg_cost_for_two_inr": 500,
+          "currency": "INR",
+          "rating": 4.3,
+          "dietary_options": ["vegetarian", "vegan"],
+          "signature_dishes": ["Ghee Roast Dosa", "Filter Coffee"]
+        },
+        {
+          "name": "Rapsy Restaurant",
+          "cuisine": ["Kerala", "North Indian"],
+          "neighborhood": "Main Bazaar",
+          "price_tier": "budget",
+          "avg_cost_for_two_inr": 650,
+          "currency": "INR",
+          "rating": 4.4,
+          "dietary_options": ["vegetarian", "non-vegetarian"],
+          "signature_dishes": ["Kerala Parotta", "Malabar Chicken Curry"]
+        }
+      ]
+    },
+    {
+      "name": "Manali",
+      "aliases": ["Kullu Manali"],
+      "country": "India",
+      "description": "Himalayan mountain town in Himachal Pradesh offering pine valleys, snow peaks, and adventure sports.",
+      "best_seasons": ["March", "April", "May", "June", "October", "December"],
+      "tags": ["mountains", "adventure", "snow", "trekking", "nature"],
+      "coordinates": {"lat": 32.2432, "lon": 77.1892},
+      "estimated_daily_budget_inr": {"budget": 2100, "midrange": 5200, "luxury": 13000},
+      "source": "travelwise_curated_local_catalog",
+      "retrieved_at": "2026-12-01T00:00:00Z",
+      "information_type": "cached",
+      "confidence": "high",
+      "monthly_profiles": {
+        "1": {"avg_high_c": 9.5, "avg_low_c": -2.0, "rainfall_mm": 95, "humidity_pct": 68, "condition": "Snowy and very cold", "crowd_index": 64, "season": "shoulder"},
+        "2": {"avg_high_c": 11.0, "avg_low_c": -0.5, "rainfall_mm": 105, "humidity_pct": 66, "condition": "Snowy and crisp", "crowd_index": 58, "season": "shoulder"},
+        "3": {"avg_high_c": 16.0, "avg_low_c": 3.5, "rainfall_mm": 110, "humidity_pct": 58, "condition": "Cool spring thaw", "crowd_index": 62, "season": "peak"},
+        "4": {"avg_high_c": 21.0, "avg_low_c": 7.0, "rainfall_mm": 70, "humidity_pct": 52, "condition": "Pleasant mountain spring", "crowd_index": 74, "season": "peak"},
+        "5": {"avg_high_c": 24.5, "avg_low_c": 10.0, "rainfall_mm": 60, "humidity_pct": 50, "condition": "Mild and sunny", "crowd_index": 88, "season": "peak"},
+        "6": {"avg_high_c": 25.5, "avg_low_c": 12.5, "rainfall_mm": 85, "humidity_pct": 60, "condition": "Warm days, cool nights", "crowd_index": 90, "season": "peak"},
+        "7": {"avg_high_c": 23.0, "avg_low_c": 14.5, "rainfall_mm": 240, "humidity_pct": 82, "condition": "Monsoon rain and landslide risk", "crowd_index": 30, "season": "off-peak"},
+        "8": {"avg_high_c": 22.5, "avg_low_c": 14.0, "rainfall_mm": 220, "humidity_pct": 84, "condition": "Monsoon showers", "crowd_index": 28, "season": "off-peak"},
+        "9": {"avg_high_c": 22.0, "avg_low_c": 10.5, "rainfall_mm": 90, "humidity_pct": 70, "condition": "Clearing post-monsoon", "crowd_index": 48, "season": "shoulder"},
+        "10": {"avg_high_c": 20.0, "avg_low_c": 5.5, "rainfall_mm": 30, "humidity_pct": 54, "condition": "Clear autumn skies", "crowd_index": 68, "season": "peak"},
+        "11": {"avg_high_c": 15.5, "avg_low_c": 1.5, "rainfall_mm": 25, "humidity_pct": 55, "condition": "Cold and sunny", "crowd_index": 50, "season": "shoulder"},
+        "12": {"avg_high_c": 11.5, "avg_low_c": -1.0, "rainfall_mm": 60, "humidity_pct": 62, "condition": "Cold with winter snowfall", "crowd_index": 78, "season": "peak"}
+      },
+      "attractions": [
+        {
+          "name": "Solang Valley",
+          "category": "adventure",
+          "description": "Alpine valley famous for paragliding, cable car rides, and winter snow activities.",
+          "rating": 4.6,
+          "estimated_duration_hours": 4.0,
+          "entry_fee_inr": 0,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "morning",
+          "tags": ["adventure", "mountains", "snow"]
+        },
+        {
+          "name": "Hadimba Devi Temple",
+          "category": "heritage",
+          "description": "16th-century cedar-wood pagoda temple nestled inside Van Vihar forest.",
+          "rating": 4.7,
+          "estimated_duration_hours": 1.5,
+          "entry_fee_inr": 0,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "morning",
+          "tags": ["culture", "architecture", "nature"]
+        },
+        {
+          "name": "Museum of Himachal Culture & Folk Art",
+          "category": "museum",
+          "description": "Compact indoor collection of traditional Himachali costumes, masks, and house models.",
+          "rating": 4.1,
+          "estimated_duration_hours": 1.0,
+          "entry_fee_inr": 20,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "afternoon",
+          "tags": ["culture", "heritage"]
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Johnson's Cafe",
+          "cuisine": ["Continental", "Himachali"],
+          "neighborhood": "Circuit House Road",
+          "price_tier": "moderate",
+          "avg_cost_for_two_inr": 1600,
+          "currency": "INR",
+          "rating": 4.5,
+          "dietary_options": ["vegetarian", "non-vegetarian"],
+          "signature_dishes": ["Grilled Himalayan Trout", "Wood-Fired Pizza"]
+        },
+        {
+          "name": "Cafe 1947",
+          "cuisine": ["Italian", "Cafe"],
+          "neighborhood": "Old Manali",
+          "price_tier": "moderate",
+          "avg_cost_for_two_inr": 1400,
+          "currency": "INR",
+          "rating": 4.4,
+          "dietary_options": ["vegetarian", "vegan", "non-vegetarian"],
+          "signature_dishes": ["Penne Arrabbiata", "Hot Chocolate"]
+        }
+      ]
+    },
+    {
+      "name": "Leh-Ladakh",
+      "aliases": ["Leh", "Ladakh"],
+      "country": "India",
+      "description": "High-altitude desert plateau featuring turquoise lakes, Buddhist monasteries, and dramatic mountain passes.",
+      "best_seasons": ["June", "July", "August", "September"],
+      "tags": ["mountains", "adventure", "road_trip", "culture", "photography", "nature"],
+      "coordinates": {"lat": 34.1526, "lon": 77.5771},
+      "estimated_daily_budget_inr": {"budget": 2800, "midrange": 6200, "luxury": 15000},
+      "source": "travelwise_curated_local_catalog",
+      "retrieved_at": "2026-12-01T00:00:00Z",
+      "information_type": "cached",
+      "confidence": "high",
+      "monthly_profiles": {
+        "1": {"avg_high_c": -2.0, "avg_low_c": -14.0, "rainfall_mm": 12, "humidity_pct": 52, "condition": "Sub-zero winter; highways closed", "crowd_index": 12, "season": "off-peak"},
+        "2": {"avg_high_c": 1.0, "avg_low_c": -11.5, "rainfall_mm": 10, "humidity_pct": 50, "condition": "Freezing and dry", "crowd_index": 14, "season": "off-peak"},
+        "3": {"avg_high_c": 6.5, "avg_low_c": -6.0, "rainfall_mm": 12, "humidity_pct": 46, "condition": "Cold early spring", "crowd_index": 20, "season": "off-peak"},
+        "4": {"avg_high_c": 12.5, "avg_low_c": -1.0, "rainfall_mm": 8, "humidity_pct": 40, "condition": "Cold and sunny", "crowd_index": 34, "season": "shoulder"},
+        "5": {"avg_high_c": 17.5, "avg_low_c": 3.5, "rainfall_mm": 8, "humidity_pct": 36, "condition": "Cool days, passes opening", "crowd_index": 56, "season": "shoulder"},
+        "6": {"avg_high_c": 22.0, "avg_low_c": 7.5, "rainfall_mm": 5, "humidity_pct": 34, "condition": "Clear mountain summer", "crowd_index": 80, "season": "peak"},
+        "7": {"avg_high_c": 25.0, "avg_low_c": 10.5, "rainfall_mm": 15, "humidity_pct": 38, "condition": "Warm sunny days, rain-shadow dry", "crowd_index": 85, "season": "peak"},
+        "8": {"avg_high_c": 24.5, "avg_low_c": 10.0, "rainfall_mm": 18, "humidity_pct": 40, "condition": "Pleasant and mostly dry", "crowd_index": 82, "season": "peak"},
+        "9": {"avg_high_c": 20.5, "avg_low_c": 5.5, "rainfall_mm": 10, "humidity_pct": 35, "condition": "Crisp golden autumn", "crowd_index": 64, "season": "peak"},
+        "10": {"avg_high_c": 14.0, "avg_low_c": -1.0, "rainfall_mm": 5, "humidity_pct": 36, "condition": "Chilly and quiet", "crowd_index": 32, "season": "shoulder"},
+        "11": {"avg_high_c": 7.5, "avg_low_c": -6.5, "rainfall_mm": 4, "humidity_pct": 42, "condition": "Very cold", "crowd_index": 15, "season": "off-peak"},
+        "12": {"avg_high_c": 1.5, "avg_low_c": -11.0, "rainfall_mm": 8, "humidity_pct": 48, "condition": "Harsh winter cold", "crowd_index": 12, "season": "off-peak"}
+      },
+      "attractions": [
+        {
+          "name": "Pangong Tso",
+          "category": "nature",
+          "description": "High-altitude saline lake changing shades of blue across the Changthang plateau.",
+          "rating": 4.9,
+          "estimated_duration_hours": 5.0,
+          "entry_fee_inr": 400,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "morning",
+          "tags": ["nature", "photography", "road_trip"]
+        },
+        {
+          "name": "Thiksey Monastery",
+          "category": "culture",
+          "description": "Twelve-story Tibetan Buddhist monastery overlooking the Indus Valley.",
+          "rating": 4.8,
+          "estimated_duration_hours": 2.0,
+          "entry_fee_inr": 50,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "early morning",
+          "tags": ["heritage", "culture", "architecture"]
+        },
+        {
+          "name": "Hall of Fame Museum",
+          "category": "museum",
+          "description": "Indoor heritage museum chronicling Ladakhi culture and high-altitude defence history.",
+          "rating": 4.8,
+          "estimated_duration_hours": 1.5,
+          "entry_fee_inr": 100,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "afternoon",
+          "tags": ["heritage", "museum"]
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "The Tibetan Kitchen",
+          "cuisine": ["Tibetan", "Ladakhi", "Chinese"],
+          "neighborhood": "Fort Road",
+          "price_tier": "moderate",
+          "avg_cost_for_two_inr": 1100,
+          "currency": "INR",
+          "rating": 4.6,
+          "dietary_options": ["vegetarian", "non-vegetarian", "vegan"],
+          "signature_dishes": ["Thukpa", "Thenthuk", "Steamed Momos"]
+        },
+        {
+          "name": "Bon Appetit",
+          "cuisine": ["Continental", "Ladakhi"],
+          "neighborhood": "Changspa Road",
+          "price_tier": "moderate",
+          "avg_cost_for_two_inr": 1300,
+          "currency": "INR",
+          "rating": 4.5,
+          "dietary_options": ["vegetarian", "non-vegetarian"],
+          "signature_dishes": ["Apricot Tart", "Wood-Fired Pizza"]
+        }
+      ]
+    },
+    {
+      "name": "Varanasi",
+      "aliases": ["Banaras", "Kashi"],
+      "country": "India",
+      "description": "Ancient spiritual city on the banks of the Ganga famous for river ghats, evening aarti, silk weaving, and street food.",
+      "best_seasons": ["October", "November", "December", "January", "February", "March"],
+      "tags": ["heritage", "culture", "spiritual", "food", "photography"],
+      "coordinates": {"lat": 25.3176, "lon": 82.9739},
+      "estimated_daily_budget_inr": {"budget": 1800, "midrange": 4500, "luxury": 12000},
+      "source": "travelwise_curated_local_catalog",
+      "retrieved_at": "2026-12-01T00:00:00Z",
+      "information_type": "cached",
+      "confidence": "high",
+      "monthly_profiles": {
+        "1": {"avg_high_c": 22.0, "avg_low_c": 9.0, "rainfall_mm": 18, "humidity_pct": 70, "condition": "Cool with morning river mist", "crowd_index": 76, "season": "peak"},
+        "2": {"avg_high_c": 26.0, "avg_low_c": 12.0, "rainfall_mm": 16, "humidity_pct": 60, "condition": "Pleasant and sunny", "crowd_index": 74, "season": "peak"},
+        "3": {"avg_high_c": 33.0, "avg_low_c": 17.5, "rainfall_mm": 10, "humidity_pct": 44, "condition": "Warm and dry", "crowd_index": 64, "season": "peak"},
+        "4": {"avg_high_c": 39.0, "avg_low_c": 23.0, "rainfall_mm": 6, "humidity_pct": 34, "condition": "Hot", "crowd_index": 36, "season": "off-peak"},
+        "5": {"avg_high_c": 41.5, "avg_low_c": 26.5, "rainfall_mm": 12, "humidity_pct": 36, "condition": "Extreme heat", "crowd_index": 25, "season": "off-peak"},
+        "6": {"avg_high_c": 38.5, "avg_low_c": 27.5, "rainfall_mm": 115, "humidity_pct": 58, "condition": "Hot and humid", "crowd_index": 30, "season": "off-peak"},
+        "7": {"avg_high_c": 33.5, "avg_low_c": 26.0, "rainfall_mm": 295, "humidity_pct": 82, "condition": "Heavy monsoon rain; rising river levels", "crowd_index": 40, "season": "off-peak"},
+        "8": {"avg_high_c": 32.8, "avg_low_c": 25.8, "rainfall_mm": 270, "humidity_pct": 84, "condition": "Monsoon showers", "crowd_index": 42, "season": "off-peak"},
+        "9": {"avg_high_c": 33.0, "avg_low_c": 24.5, "rainfall_mm": 180, "humidity_pct": 78, "condition": "Humid with receding rain", "crowd_index": 48, "season": "shoulder"},
+        "10": {"avg_high_c": 32.0, "avg_low_c": 20.0, "rainfall_mm": 35, "humidity_pct": 64, "condition": "Warm days, festival season", "crowd_index": 74, "season": "peak"},
+        "11": {"avg_high_c": 28.0, "avg_low_c": 14.0, "rainfall_mm": 8, "humidity_pct": 60, "condition": "Pleasant and festive (Dev Deepawali)", "crowd_index": 88, "season": "peak"},
+        "12": {"avg_high_c": 23.5, "avg_low_c": 10.0, "rainfall_mm": 8, "humidity_pct": 68, "condition": "Cool and crisp", "crowd_index": 82, "season": "peak"}
+      },
+      "attractions": [
+        {
+          "name": "Dashashwamedh Ghat",
+          "category": "culture",
+          "description": "Lively riverside ghat famous for the nightly Ganga Aarti ceremony.",
+          "rating": 4.8,
+          "estimated_duration_hours": 2.0,
+          "entry_fee_inr": 0,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "evening",
+          "tags": ["spiritual", "culture", "photography"]
+        },
+        {
+          "name": "Sarnath Archaeological Museum",
+          "category": "museum",
+          "description": "Museum preserving the Lion Capital of Ashoka and Buddhist sculptures.",
+          "rating": 4.6,
+          "estimated_duration_hours": 2.0,
+          "entry_fee_inr": 25,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "morning",
+          "tags": ["heritage", "history", "museum"]
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Kashi Chat Bhandar",
+          "cuisine": ["Street Food", "North Indian"],
+          "neighborhood": "Godowlia",
+          "price_tier": "budget",
+          "avg_cost_for_two_inr": 350,
+          "currency": "INR",
+          "rating": 4.5,
+          "dietary_options": ["vegetarian"],
+          "signature_dishes": ["Tamatar Chaat", "Palak Patta Chaat"]
+        },
+        {
+          "name": "Baati Chokha",
+          "cuisine": ["Bhojpuri", "North Indian"],
+          "neighborhood": "Teliyabagh",
+          "price_tier": "budget",
+          "avg_cost_for_two_inr": 600,
+          "currency": "INR",
+          "rating": 4.4,
+          "dietary_options": ["vegetarian"],
+          "signature_dishes": ["Litti Chokha", "Sattu Paratha"]
+        }
+      ]
+    },
+    {
+      "name": "Kyoto",
+      "aliases": [],
+      "country": "Japan",
+      "description": "Cultural heart of Japan featuring classical Buddhist temples, bamboo groves, traditional wooden machiya, and kaiseki dining.",
+      "best_seasons": ["March", "April", "May", "October", "November"],
+      "tags": ["heritage", "culture", "food", "architecture", "photography", "nature"],
+      "coordinates": {"lat": 35.0116, "lon": 135.7681},
+      "estimated_daily_budget_inr": {"budget": 7500, "midrange": 16000, "luxury": 38000},
+      "source": "travelwise_curated_local_catalog",
+      "retrieved_at": "2026-12-01T00:00:00Z",
+      "information_type": "cached",
+      "confidence": "high",
+      "monthly_profiles": {
+        "1": {"avg_high_c": 9.0, "avg_low_c": 1.2, "rainfall_mm": 50, "humidity_pct": 66, "condition": "Cold and crisp", "crowd_index": 42, "season": "off-peak"},
+        "2": {"avg_high_c": 10.0, "avg_low_c": 1.5, "rainfall_mm": 68, "humidity_pct": 65, "condition": "Chilly with plum blossoms late month", "crowd_index": 45, "season": "shoulder"},
+        "3": {"avg_high_c": 14.0, "avg_low_c": 4.5, "rainfall_mm": 112, "humidity_pct": 63, "condition": "Mild early spring", "crowd_index": 76, "season": "peak"},
+        "4": {"avg_high_c": 20.0, "avg_low_c": 9.5, "rainfall_mm": 120, "humidity_pct": 62, "condition": "Pleasant cherry blossom season", "crowd_index": 94, "season": "peak"},
+        "5": {"avg_high_c": 25.0, "avg_low_c": 14.5, "rainfall_mm": 150, "humidity_pct": 63, "condition": "Warm and lush green", "crowd_index": 72, "season": "peak"},
+        "6": {"avg_high_c": 28.0, "avg_low_c": 19.0, "rainfall_mm": 215, "humidity_pct": 72, "condition": "Rainy season (Tsuyu)", "crowd_index": 50, "season": "off-peak"},
+        "7": {"avg_high_c": 32.0, "avg_low_c": 23.0, "rainfall_mm": 220, "humidity_pct": 74, "condition": "Hot and humid", "crowd_index": 64, "season": "shoulder"},
+        "8": {"avg_high_c": 33.5, "avg_low_c": 24.0, "rainfall_mm": 145, "humidity_pct": 70, "condition": "Hot summer", "crowd_index": 60, "season": "off-peak"},
+        "9": {"avg_high_c": 29.0, "avg_low_c": 20.0, "rainfall_mm": 165, "humidity_pct": 70, "condition": "Warm with occasional typhoons", "crowd_index": 56, "season": "shoulder"},
+        "10": {"avg_high_c": 23.0, "avg_low_c": 13.5, "rainfall_mm": 120, "humidity_pct": 66, "condition": "Crisp and comfortable", "crowd_index": 78, "season": "peak"},
+        "11": {"avg_high_c": 17.0, "avg_low_c": 7.5, "rainfall_mm": 75, "humidity_pct": 68, "condition": "Cool autumn foliage season", "crowd_index": 92, "season": "peak"},
+        "12": {"avg_high_c": 11.5, "avg_low_c": 3.0, "rainfall_mm": 50, "humidity_pct": 67, "condition": "Cold and tranquil", "crowd_index": 54, "season": "shoulder"}
+      },
+      "attractions": [
+        {
+          "name": "Fushimi Inari Taisha",
+          "category": "heritage",
+          "description": "Mountain shrine famed for thousands of vermilion torii gates.",
+          "rating": 4.9,
+          "estimated_duration_hours": 2.5,
+          "entry_fee_inr": 0,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "early morning",
+          "tags": ["culture", "photography", "nature"]
+        },
+        {
+          "name": "Kyoto National Museum",
+          "category": "museum",
+          "description": "Premier indoor art museum showcasing Japanese ceramics, paintings, and calligraphy.",
+          "rating": 4.6,
+          "estimated_duration_hours": 2.0,
+          "entry_fee_inr": 400,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "afternoon",
+          "tags": ["culture", "heritage", "museum"]
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Nishiki Market Food Stalls",
+          "cuisine": ["Japanese", "Street Food"],
+          "neighborhood": "Nakagyo",
+          "price_tier": "moderate",
+          "avg_cost_for_two_inr": 2200,
+          "currency": "INR",
+          "rating": 4.5,
+          "dietary_options": ["vegetarian", "non-vegetarian"],
+          "signature_dishes": ["Matcha Sweets", "Yuba", "Tamagoyaki"]
+        },
+        {
+          "name": "Mumokuteki Cafe",
+          "cuisine": ["Japanese", "Vegan"],
+          "neighborhood": "Teramachi",
+          "price_tier": "moderate",
+          "avg_cost_for_two_inr": 2600,
+          "currency": "INR",
+          "rating": 4.6,
+          "dietary_options": ["vegetarian", "vegan"],
+          "signature_dishes": ["Tofu Hamburg Plate", "Vegan Ramen"]
+        }
+      ]
+    },
+    {
+      "name": "Bali",
+      "aliases": ["Ubud", "Seminyak", "Denpasar"],
+      "country": "Indonesia",
+      "description": "Tropical island blending volcanic rice terraces, surf beaches, Hindu temples, and wellness cafes.",
+      "best_seasons": ["April", "May", "June", "July", "August", "September", "October"],
+      "tags": ["beaches", "nature", "relaxation", "culture", "food", "adventure"],
+      "coordinates": {"lat": -8.4095, "lon": 115.1889},
+      "estimated_daily_budget_inr": {"budget": 4000, "midrange": 9500, "luxury": 24000},
+      "source": "travelwise_curated_local_catalog",
+      "retrieved_at": "2026-12-01T00:00:00Z",
+      "information_type": "cached",
+      "confidence": "high",
+      "monthly_profiles": {
+        "1": {"avg_high_c": 30.5, "avg_low_c": 24.5, "rainfall_mm": 340, "humidity_pct": 85, "condition": "Wet monsoon season", "crowd_index": 56, "season": "off-peak"},
+        "2": {"avg_high_c": 30.8, "avg_low_c": 24.5, "rainfall_mm": 280, "humidity_pct": 84, "condition": "Tropical rain showers", "crowd_index": 48, "season": "off-peak"},
+        "3": {"avg_high_c": 31.0, "avg_low_c": 24.2, "rainfall_mm": 210, "humidity_pct": 82, "condition": "Humid, transitioning drier", "crowd_index": 52, "season": "shoulder"},
+        "4": {"avg_high_c": 31.2, "avg_low_c": 24.0, "rainfall_mm": 95, "humidity_pct": 78, "condition": "Warm and mostly sunny", "crowd_index": 64, "season": "peak"},
+        "5": {"avg_high_c": 30.8, "avg_low_c": 23.8, "rainfall_mm": 75, "humidity_pct": 76, "condition": "Dry season onset, sunny", "crowd_index": 70, "season": "peak"},
+        "6": {"avg_high_c": 30.0, "avg_low_c": 23.2, "rainfall_mm": 55, "humidity_pct": 74, "condition": "Sunny with cool ocean breeze", "crowd_index": 78, "season": "peak"},
+        "7": {"avg_high_c": 29.5, "avg_low_c": 22.8, "rainfall_mm": 40, "humidity_pct": 73, "condition": "Dry and breezy", "crowd_index": 88, "season": "peak"},
+        "8": {"avg_high_c": 29.5, "avg_low_c": 22.8, "rainfall_mm": 25, "humidity_pct": 72, "condition": "Dry, clear skies", "crowd_index": 90, "season": "peak"},
+        "9": {"avg_high_c": 30.2, "avg_low_c": 23.2, "rainfall_mm": 45, "humidity_pct": 74, "condition": "Sunny and pleasant", "crowd_index": 76, "season": "peak"},
+        "10": {"avg_high_c": 31.0, "avg_low_c": 24.0, "rainfall_mm": 95, "humidity_pct": 77, "condition": "Warm with light late showers", "crowd_index": 68, "season": "shoulder"},
+        "11": {"avg_high_c": 31.2, "avg_low_c": 24.3, "rainfall_mm": 175, "humidity_pct": 81, "condition": "Humid with afternoon showers", "crowd_index": 56, "season": "shoulder"},
+        "12": {"avg_high_c": 30.8, "avg_low_c": 24.5, "rainfall_mm": 285, "humidity_pct": 84, "condition": "Festive but rainy", "crowd_index": 74, "season": "off-peak"}
+      },
+      "attractions": [
+        {
+          "name": "Tegallalang Rice Terraces",
+          "category": "nature",
+          "description": "Sculpted emerald rice paddies using the traditional Balinese subak irrigation system.",
+          "rating": 4.6,
+          "estimated_duration_hours": 2.0,
+          "entry_fee_inr": 250,
+          "currency": "INR",
+          "indoor": false,
+          "best_time_of_day": "early morning",
+          "tags": ["nature", "photography"]
+        },
+        {
+          "name": "Agung Rai Museum of Art (ARMA)",
+          "category": "museum",
+          "description": "Indoor-outdoor cultural campus displaying classical and contemporary Balinese paintings.",
+          "rating": 4.5,
+          "estimated_duration_hours": 2.0,
+          "entry_fee_inr": 550,
+          "currency": "INR",
+          "indoor": true,
+          "best_time_of_day": "afternoon",
+          "tags": ["culture", "heritage", "museum"]
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Warung Biah Biah",
+          "cuisine": ["Indonesian", "Balinese"],
+          "neighborhood": "Ubud",
+          "price_tier": "budget",
+          "avg_cost_for_two_inr": 900,
+          "currency": "INR",
+          "rating": 4.6,
+          "dietary_options": ["vegetarian", "non-vegetarian", "vegan"],
+          "signature_dishes": ["Nasi Campur", "Gado Gado"]
+        },
+        {
+          "name": "Moksa Plant-Based Restaurant",
+          "cuisine": ["Indonesian", "Vegan"],
+          "neighborhood": "Ubud",
+          "price_tier": "moderate",
+          "avg_cost_for_two_inr": 2400,
+          "currency": "INR",
+          "rating": 4.7,
+          "dietary_options": ["vegetarian", "vegan", "gluten-free"],
+          "signature_dishes": ["Jackfruit Rendang", "Permaculture Salad"]
+        }
+      ]
+    }
+  ]
+}
