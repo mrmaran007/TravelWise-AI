@@ -1,0 +1,14 @@
+{
+  "trip_id": "trip-sample-001",
+  "origin": "Bengaluru",
+  "destinations": ["Jaipur", "Goa"],
+  "start_date": "2026-11-12",
+  "end_date": "2026-11-18",
+  "traveller_count": 2,
+  "currency": "INR",
+  "budget": 75000,
+  "preferences": {
+    "interests": ["heritage", "food", "beaches"],
+    "dietary": ["vegetarian"]
+  }
+}
